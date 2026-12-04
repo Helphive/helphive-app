@@ -87,6 +87,8 @@ typecheck`, `npm run lint`, then Prettier, pushing any formatting fixes to the P
        contains no attestation debug token.
     6. Publish `helphive-phones.apk` and `helphive-universal.apk` with `gh release create v1.N.0` (tag `v1.N.0`, title
        "Production N (1.N.0)", notes from `CHANGELOG.md`). Betas are pre-releases (`--prerelease --latest=false`).
+    7. Keep only the two newest production releases: delete older releases and any betas with
+       `gh release delete <tag> --yes`. Tags stay, and the release notes live in `CHANGELOG.md`.
 
     `eas.json` is still in the repo, but EAS isn't used for releases. Its remote build counter is behind the real
     `versionCode`, so an EAS build would reuse an old number.

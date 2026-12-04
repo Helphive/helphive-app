@@ -51,4 +51,5 @@ Reported as version 1.0.0 (build 24).
 
 ## Production 13 and earlier
 
-See the [GitHub releases](https://github.com/Helphive/helphive-app/releases) from `production-07` to `production-13`.
+Their GitHub releases were removed on 2026-12-05, when GitHub Releases started keeping only the two newest
+production releases; the `production-NN` tags still mark their commits.
