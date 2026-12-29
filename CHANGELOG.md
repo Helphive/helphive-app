@@ -7,6 +7,19 @@ of Production N. A test build before a release is `1.N.0-beta.K`. Profile → Ap
 Android build number, which only ever goes up, is listed with each release. Releases up to Production 14 all
 reported version 1.0.0.
 
+## 1.16.1 (Production 16), 2026-12-30
+
+Build 28.
+
+### Changed
+
+- The app runs on the latest versions of everything it is built with (Expo SDK 58.1, React Native 0.88.2, the chat,
+  push notification and navigation libraries). Nothing looks or works differently.
+
+### Fixed
+
+- A crash at launch that the newer touch-gesture library would otherwise cause.
+
 ## 1.16.0 (Production 16), 2026-11-21
 
 Build 27.
