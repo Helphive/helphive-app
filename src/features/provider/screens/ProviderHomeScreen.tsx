@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { StyleSheet, Switch, View } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import dayjs from "dayjs";

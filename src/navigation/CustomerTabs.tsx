@@ -1,4 +1,3 @@
-import React from "react";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { TabBar, type TabItem } from "@/ui";
 import { BookingsIcon, ChatIcon, HomeIcon, ProfileIcon } from "@/ui/icons";

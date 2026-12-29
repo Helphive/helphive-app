@@ -8,8 +8,7 @@ import { logOut, setCredentials } from "./slice";
 import { clearSessionCaches } from "./session";
 
 export type SignInResult =
-	| { ok: true }
-	| { ok: false; reason: "unverified" | "invalid" | "network" | "server" | "unknown" };
+	{ ok: true } | { ok: false; reason: "unverified" | "invalid" | "network" | "server" | "unknown" };
 
 /**
  * Signs in and sets up everything a session needs: tokens (store + secure storage) and fresh caches; push and chat

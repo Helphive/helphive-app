@@ -1,4 +1,3 @@
-import React from "react";
 import { Panel, TextField } from "@/ui";
 import type { ProviderApplication } from "../../useProviderApplication";
 import { FieldStack } from "./FieldStack";

@@ -1,4 +1,4 @@
-import React, { type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { View } from "react-native";
 import { Button, Panel, SelectableTile, Text, space, makeStyles } from "@/ui";
 import { DOCS, JOBS } from "../../application";

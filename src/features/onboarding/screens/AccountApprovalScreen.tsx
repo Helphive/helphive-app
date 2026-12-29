@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { useNavigation } from "@react-navigation/native";
 import { Button, Notice, useToast } from "@/ui";
 import { SuccessIcon } from "@/ui/icons";

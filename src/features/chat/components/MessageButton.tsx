@@ -1,4 +1,3 @@
-import React from "react";
 import { useNavigation } from "@react-navigation/native";
 import { Button, useToast } from "@/ui";
 import { ChatIcon } from "@/ui/icons";

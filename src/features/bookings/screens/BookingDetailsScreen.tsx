@@ -1,4 +1,3 @@
-import React from "react";
 import { StyleSheet, View } from "react-native";
 import { ErrorState, Notice, Panel, Screen, ScreenHeader, Skeleton, ListSkeleton, Text, space } from "@/ui";
 import { getErrorMessage, getErrorStatus } from "@/services/api/errors";

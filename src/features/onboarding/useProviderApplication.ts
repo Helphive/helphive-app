@@ -16,9 +16,7 @@ import {
 import { onApplicationUploadProgress, useSubmitProviderApplicationMutation } from "./api";
 
 export type SubmitState =
-	| { status: "idle" }
-	| { status: "sending"; progress: number }
-	| { status: "failed"; message: string };
+	{ status: "idle" } | { status: "sending"; progress: number } | { status: "failed"; message: string };
 
 const emptyForm = (user?: UserDetails | null): ApplicationForm => ({
 	text: {

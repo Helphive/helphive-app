@@ -1,4 +1,3 @@
-import React from "react";
 import { View } from "react-native";
 import { WebView, type WebViewNavigation } from "react-native-webview";
 import { Screen, ScreenHeader, makeStyles } from "@/ui";

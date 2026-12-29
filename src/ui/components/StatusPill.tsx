@@ -1,4 +1,3 @@
-import React from "react";
 import { View, type ViewStyle } from "react-native";
 import { Text } from "../Text";
 import { radius } from "../tokens";
@@ -42,13 +41,7 @@ export function useToneStyle(tone: Tone): ToneStyle {
 }
 
 export type BookingDisplayStatus =
-	| "scheduled"
-	| "accepted"
-	| "awaiting_start_approval"
-	| "in_progress"
-	| "completed"
-	| "cancelled"
-	| "expired";
+	"scheduled" | "accepted" | "awaiting_start_approval" | "in_progress" | "completed" | "cancelled" | "expired";
 
 export const BOOKING_STATUS: Record<BookingDisplayStatus, { label: string; tone: Tone }> = {
 	scheduled: { label: "Scheduled", tone: "grey" },

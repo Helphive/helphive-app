@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { BackHandler, View } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import {

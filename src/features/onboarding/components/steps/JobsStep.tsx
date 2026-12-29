@@ -1,4 +1,3 @@
-import React from "react";
 import { Panel, SelectableTileGroup, useTheme } from "@/ui";
 import { LinenPorterIcon, PublicAreaIcon, RoomAttendantIcon, type AppIcon } from "@/ui/icons";
 import { JOBS, type JobKey } from "../../application";

@@ -1,4 +1,4 @@
-import React, { type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { Pressable, StyleSheet, View, type TextStyle } from "react-native";
 import { Text } from "../Text";
 import { radius, space } from "../tokens";

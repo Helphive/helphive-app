@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { ConfirmDialog, BottomSheet, ListRow, Panel, useToast, useTheme } from "@/ui";
 import { BlockIcon, ReportIcon } from "@/ui/icons";
 import { getErrorMessage } from "@/services/api/errors";

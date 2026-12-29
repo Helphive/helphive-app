@@ -1,4 +1,4 @@
-import React, { type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { View } from "react-native";
 import { Logo, StatusPill, Text, radius, space, type Tone, makeStyles } from "@/ui";
 import { formatDayTime, formatMoney, pluralHours } from "@/lib/format";

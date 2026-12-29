@@ -1,4 +1,4 @@
-import React, { memo } from "react";
+import { memo } from "react";
 import { Pressable, View } from "react-native";
 import { Avatar, Count, Text, space, makeStyles } from "@/ui";
 import { formatDate } from "@/lib/format";

@@ -10,16 +10,16 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Checkout code
-              uses: actions/checkout@v3
+              uses: actions/checkout@v7
 
             - name: Set up Node.js
-              uses: actions/setup-node@v3
+              uses: actions/setup-node@v7
               with:
                   node-version-file: .nvmrc
 
             - name: Install dependencies for app
               run: |
-                  npm install --legacy-peer-deps
+                  npm ci
 
             - name: Type check
               run: |
@@ -31,12 +31,14 @@ jobs:
 
             - name: Run Prettier (check formatting) on app
               run: |
-                  npm run format --write
+                  npm run format
 
             - name: Commit and push changes if any
+              env:
+                  HEAD_REF: ${{ github.event.pull_request.head.ref }}
               run: |
                   git config --global user.name 'github-actions[bot]'
                   git config --global user.email 'github-actions[bot]@users.noreply.github.com'
                   git add .
                   git commit -m "Auto-fix lint and format issues" || echo "No changes to commit"
-                  git push origin HEAD:${{ github.event.pull_request.head.ref }} || echo "No changes to push"
+                  git push origin "HEAD:$HEAD_REF" || echo "No changes to push"

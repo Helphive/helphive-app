@@ -1,7 +1,7 @@
 // Choosing a booking's location: search (through the API), a map with a movable pin, the current location, and
 // the customer's own address text. Contract and behaviour: scratch/address/address-contract.md (same as the web's
 // helphive-web/src/components/location/LocationPicker.tsx).
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ActivityIndicator, Pressable, View } from "react-native";
 import * as Location from "expo-location";
 import { Button, Notice, Skeleton, Text, TextField, IconButton, radius, space, makeStyles, useTheme } from "@/ui";

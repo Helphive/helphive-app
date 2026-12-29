@@ -1,4 +1,3 @@
-import React from "react";
 import { ActivityIndicator, Pressable, View } from "react-native";
 import { Text, makeStyles, radius, space, useTheme } from "@/ui";
 import { ArrowRightIcon, ProfileIcon, ProviderIcon } from "@/ui/icons";

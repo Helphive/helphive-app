@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Image, View } from "react-native";
 import { Text } from "../Text";
 import { makeStyles, useTheme } from "../theme";

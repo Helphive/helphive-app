@@ -1,4 +1,3 @@
-import React from "react";
 import { StyleSheet, View } from "react-native";
 import { Text, space, useTheme } from "@/ui";
 import { ErrorIcon } from "@/ui/icons";

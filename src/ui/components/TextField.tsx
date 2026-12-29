@@ -1,4 +1,4 @@
-import React, { forwardRef, useState, type ReactNode } from "react";
+import { forwardRef, useState, type ReactNode } from "react";
 import { TextInput, View, type TextInputInstance, type TextInputProps, type ViewStyle } from "react-native";
 import { Text } from "../Text";
 import { font, fontSize, layout, radius, space } from "../tokens";

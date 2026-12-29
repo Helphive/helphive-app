@@ -1,4 +1,4 @@
-import React, { forwardRef, useState } from "react";
+import { forwardRef, useState } from "react";
 import type { TextInputInstance } from "react-native";
 import { TextField, type TextFieldProps } from "./TextField";
 import { IconButton } from "./IconButton";

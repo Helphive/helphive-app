@@ -1,4 +1,3 @@
-import React from "react";
 import { View } from "react-native";
 import type { Dayjs } from "dayjs";
 import { Button, Panel, Text, space, makeStyles, useTheme } from "@/ui";

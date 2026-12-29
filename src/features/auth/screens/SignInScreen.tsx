@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Keyboard, StyleSheet, View } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { Button, ConfirmDialog, Divider, LinkButton, Notice, PasswordField, TextField, space } from "@/ui";
