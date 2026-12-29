@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { TurboModuleRegistry } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import * as Font from "expo-font";
@@ -20,6 +21,11 @@ import { openFromPush } from "@/features/notifications/openFromPush";
 import RootNavigator from "@/navigation/RootNavigator";
 import { linking } from "@/navigation/linking";
 import type { RootRouteName, RootStackParamList } from "@/navigation/types";
+
+// Gesture Handler 3.3 reads its module id while rendering GestureHandlerRootView, and only loading its native module sets
+// that id. Metro's inline requires leave the module unloaded until then, so the app crashed at launch. Fixed upstream in
+// 3.4.0; remove this once Expo's pinned version includes it (software-mansion/react-native-gesture-handler#4523).
+TurboModuleRegistry.get("RNGestureHandlerModule");
 
 // Keep the native splash up until the appearance choice, the fonts and the first session check are all ready.
 SplashScreen.preventAutoHideAsync().catch(() => {});
