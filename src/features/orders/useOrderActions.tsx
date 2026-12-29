@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { ConfirmDialog, useToast } from "@/ui";
 import { getErrorMessage } from "@/services/api/errors";
 import { getDisplayStatus } from "@/lib/format";

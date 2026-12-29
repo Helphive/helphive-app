@@ -1,4 +1,3 @@
-import React from "react";
 import { Button, Skeleton, StatGroup, StatTile, Text } from "@/ui";
 import { formatMoney } from "@/lib/format";
 

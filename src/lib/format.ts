@@ -29,13 +29,7 @@ export const pluralHours = (hours?: number) => `${hours || 0} ${(hours || 0) ===
 export const formatTimeAgo = (date?: string | Date | null) => (date ? dayjs(date).fromNow() : "");
 
 export type DisplayStatus =
-	| "scheduled"
-	| "accepted"
-	| "awaiting_start_approval"
-	| "in_progress"
-	| "completed"
-	| "cancelled"
-	| "expired";
+	"scheduled" | "accepted" | "awaiting_start_approval" | "in_progress" | "completed" | "cancelled" | "expired";
 
 // Mirrors the backend's derived `displayStatus`, for bookings fetched before it existed.
 export const getDisplayStatus = (booking: any): DisplayStatus => {

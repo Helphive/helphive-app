@@ -1,4 +1,4 @@
-import React, { createContext, useCallback, useContext, useRef, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useRef, useState, type ReactNode } from "react";
 import { Linking, PermissionsAndroid, Platform } from "react-native";
 import * as Location from "expo-location";
 import * as ImagePicker from "expo-image-picker";

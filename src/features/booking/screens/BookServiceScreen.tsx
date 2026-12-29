@@ -1,4 +1,3 @@
-import React from "react";
 import { StyleSheet, View } from "react-native";
 import { Button, Notice, PageTitle, Screen, SelectableTileGroup, ShiftRuler, StepProgress, Text, space } from "@/ui";
 import { formatTime, pluralHours, formatMoney } from "@/lib/format";

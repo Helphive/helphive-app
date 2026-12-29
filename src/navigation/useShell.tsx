@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import { useNavigation } from "@react-navigation/native";
 import { AppHeader } from "@/ui";
 import { useAuthCheck } from "@/features/auth/useAuthCheck";

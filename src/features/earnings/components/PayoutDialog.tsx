@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { BottomSheet, Button, Text, TextField } from "@/ui";
 import { formatMoney } from "@/lib/format";
 

@@ -1,4 +1,3 @@
-import React from "react";
 import { IconTile } from "@/ui";
 import { LinenPorterIcon, PublicAreaIcon, RoomAttendantIcon, ServiceIconFallback, type AppIcon } from "@/ui/icons";
 

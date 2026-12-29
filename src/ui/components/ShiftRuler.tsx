@@ -1,4 +1,4 @@
-import React, { memo, useMemo, useState } from "react";
+import { memo, useMemo, useState } from "react";
 import { View, type LayoutChangeEvent, type ViewStyle } from "react-native";
 import dayjs, { type Dayjs } from "dayjs";
 import { Text } from "../Text";

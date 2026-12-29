@@ -1,4 +1,3 @@
-import React from "react";
 import { Share, StyleSheet, View } from "react-native";
 import { Button, ErrorState, Panel, Screen, ScreenHeader, Skeleton, space, useToast } from "@/ui";
 import { ShareIcon } from "@/ui/icons";

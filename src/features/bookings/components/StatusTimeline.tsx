@@ -1,4 +1,3 @@
-import React from "react";
 import { View } from "react-native";
 import { BOOKING_STATUS, Text, space, type BookingDisplayStatus, byScheme, makeStyles, useTheme } from "@/ui";
 import { CheckMarkIcon, CloseIcon } from "@/ui/icons";
@@ -56,14 +55,12 @@ export function buildTimeline(b: TimelineInput): Step[] {
 	return steps;
 }
 
-const DOT = byScheme(
-	(color): Record<StepState, string> => ({
-		done: color.inkFill,
-		current: color.brandFill,
-		pending: color.lineStrong,
-		error: color.redFill,
-	}),
-);
+const DOT = byScheme((color): Record<StepState, string> => ({
+	done: color.inkFill,
+	current: color.brandFill,
+	pending: color.lineStrong,
+	error: color.redFill,
+}));
 const STATE_LABEL: Record<StepState, string> = { done: "done", current: "next", pending: "to come", error: "" };
 
 export function StatusTimeline(props: TimelineInput) {

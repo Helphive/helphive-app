@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { BottomSheet, ListRow, Panel } from "@/ui";
 import { DocumentIcon, PhotoCameraIcon, PhotoIcon } from "@/ui/icons";
 import { DOCS, type DocKey } from "../../application";

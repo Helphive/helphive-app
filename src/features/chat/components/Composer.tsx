@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { TextInput, View } from "react-native";
 import { IconButton, font, fontSize, radius, space, makeStyles, useTheme } from "@/ui";
 import { useBottomInset } from "@/ui/useBottomInset";

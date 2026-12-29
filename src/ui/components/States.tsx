@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { AccessibilityInfo, Animated, View, type DimensionValue, type ViewStyle } from "react-native";
 import { Text } from "../Text";
 import { radius, space } from "../tokens";

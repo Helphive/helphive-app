@@ -6,15 +6,7 @@
 //
 // makeStyles builds one StyleSheet per scheme, the first time it is needed, and hands the same object to every render
 // and every list row afterwards. Never call the hook it returns outside a component.
-import React, {
-	createContext,
-	useCallback,
-	useContext,
-	useLayoutEffect,
-	useMemo,
-	useState,
-	type ReactNode,
-} from "react";
+import { createContext, useCallback, useContext, useLayoutEffect, useMemo, useState, type ReactNode } from "react";
 import { Appearance, StyleSheet, useColorScheme } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import {

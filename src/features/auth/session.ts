@@ -7,12 +7,7 @@ import { deleteRefreshToken, getRefreshToken } from "@/services/secureStore";
 import { RootStackParamList } from "@/navigation/types";
 
 export type HomeRoute =
-	| "ProviderDetails"
-	| "ProviderHome"
-	| "AccountApproval"
-	| "AccountRejected"
-	| "AccountPending"
-	| "CustomerHome";
+	"ProviderDetails" | "ProviderHome" | "AccountApproval" | "AccountRejected" | "AccountPending" | "CustomerHome";
 
 // How long the splash screen may wait for the first user-info result before the app opens on Home and lets it finish.
 const BOOTSTRAP_TIMEOUT_MS = 8000;

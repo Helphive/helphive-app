@@ -13,9 +13,9 @@ Build 27.
 
 ### Added
 
--   The app proves to the server that it is a genuine HelpHive build on a genuine Android phone (Google Play
-    Integrity, which works for APKs installed outside Google Play). The server only answers genuine builds, so
-    Production 15 and earlier must update to this version.
+- The app proves to the server that it is a genuine HelpHive build on a genuine Android phone (Google Play
+  Integrity, which works for APKs installed outside Google Play). The server only answers genuine builds, so
+  Production 15 and earlier must update to this version.
 
 ## 1.15.0 (Production 15), 2026-11-21
 
@@ -23,9 +23,9 @@ Build 25.
 
 ### Changed
 
--   The demo accounts are now `user@helphive.himaiz.com` and `provider@helphive.himaiz.com`. The demo tiles on the
-    sign-in screen use them. Older app versions still sign in with the previous addresses.
--   The app reports its real version, 1.15.0, in Profile → App version and in error reports, instead of 1.0.0.
+- The demo accounts are now `user@helphive.himaiz.com` and `provider@helphive.himaiz.com`. The demo tiles on the
+  sign-in screen use them. Older app versions still sign in with the previous addresses.
+- The app reports its real version, 1.15.0, in Profile → App version and in error reports, instead of 1.0.0.
 
 ## 1.14.0 (Production 14), 2026-11-20
 
@@ -33,21 +33,21 @@ Reported as version 1.0.0 (build 24).
 
 ### Added
 
--   Providers stay online with the app closed: "New job available" arrives as a push notification until they switch
-    off or sign out. Switching on sends a "You're online" push.
--   Booking cards in chat when a booking is accepted, started, completed or cancelled, with the current booking shown
-    under the chat header.
--   Dark mode (Profile → Appearance: System, Light or Dark). The splash screen and the date and time pickers follow it.
--   A download for phones only (`helphive-phones.apk`), about 52 MB.
+- Providers stay online with the app closed: "New job available" arrives as a push notification until they switch
+  off or sign out. Switching on sends a "You're online" push.
+- Booking cards in chat when a booking is accepted, started, completed or cancelled, with the current booking shown
+  under the chat header.
+- Dark mode (Profile → Appearance: System, Light or Dark). The splash screen and the date and time pickers follow it.
+- A download for phones only (`helphive-phones.apk`), about 52 MB.
 
 ### Changed
 
--   If a provider accepts a booking but never starts it, it is cancelled and the customer is refunded in full after the
-    shift ends.
--   The provider switch shows the real state; if switching off can't reach the server, it stays on and says so.
--   Service choices are tick-box tiles; demo accounts are two tiles on the sign-in screen, which fits one screen.
--   The phones download is about 23 MB smaller than Production 13's.
--   Expo SDK 58, React Native 0.88 (New Architecture) and React Navigation 7.
+- If a provider accepts a booking but never starts it, it is cancelled and the customer is refunded in full after the
+  shift ends.
+- The provider switch shows the real state; if switching off can't reach the server, it stays on and says so.
+- Service choices are tick-box tiles; demo accounts are two tiles on the sign-in screen, which fits one screen.
+- The phones download is about 23 MB smaller than Production 13's.
+- Expo SDK 58, React Native 0.88 (New Architecture) and React Navigation 7.
 
 ## Production 13 and earlier
 

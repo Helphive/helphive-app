@@ -1,4 +1,4 @@
-import React, { memo } from "react";
+import { memo } from "react";
 import { Pressable, View } from "react-native";
 import { BookingStatusPill, Text, space, makeStyles, useTheme } from "@/ui";
 import { CalendarIcon, LocationIcon, TimeIcon, type AppIcon } from "@/ui/icons";

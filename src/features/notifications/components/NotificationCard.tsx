@@ -1,4 +1,4 @@
-import React, { memo } from "react";
+import { memo } from "react";
 import { Pressable, View } from "react-native";
 import { IconButton, Text, useToneStyle, radius, space, type Tone, makeStyles, useTheme } from "@/ui";
 import {

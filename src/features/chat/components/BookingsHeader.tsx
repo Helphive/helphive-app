@@ -1,7 +1,7 @@
 // The bookings row under the conversation header (spec: scratch/chat-cards/spec.md, section C): the most relevant
 // booking with this person in one fixed-height row that never scrolls sideways, and "All (N)", which opens the timeline
 // in a bottom sheet. Ordering rules: ../bookingEvents.ts.
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Pressable, ScrollView, View, useWindowDimensions } from "react-native";
 import dayjs from "dayjs";
 import {

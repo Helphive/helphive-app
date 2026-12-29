@@ -1,4 +1,3 @@
-import React from "react";
 import { createStackNavigator, TransitionPresets } from "@react-navigation/stack";
 import withAuthCheck from "./withAuthCheck";
 import type { RootRouteName, RootStackParamList } from "./types";

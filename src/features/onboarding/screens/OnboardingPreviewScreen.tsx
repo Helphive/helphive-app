@@ -1,4 +1,3 @@
-import React from "react";
 import type { RootScreenProps } from "@/navigation/types";
 import ProviderDetailsScreen from "./ProviderDetailsScreen";
 import AccountPendingScreen from "./AccountPendingScreen";

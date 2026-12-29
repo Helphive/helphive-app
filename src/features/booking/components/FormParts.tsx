@@ -1,4 +1,4 @@
-import React, { type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { View } from "react-native";
 import { IconButton, Panel, Text, layout, radius, space, makeStyles, useTheme } from "@/ui";
 import { AddIcon, CheckMarkIcon, RemoveIcon } from "@/ui/icons";

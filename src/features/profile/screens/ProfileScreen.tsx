@@ -1,4 +1,3 @@
-import React from "react";
 import { useNavigation } from "@react-navigation/native";
 import { ErrorState, ListSkeleton, Screen, ScreenHeader } from "@/ui";
 import { useAuthCheck } from "@/features/auth/useAuthCheck";

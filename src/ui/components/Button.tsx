@@ -1,4 +1,3 @@
-import React from "react";
 import { ActivityIndicator, Pressable, StyleSheet, View, type PressableProps, type ViewStyle } from "react-native";
 import { Text } from "../Text";
 import { layout, radius, space } from "../tokens";

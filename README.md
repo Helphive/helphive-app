@@ -46,8 +46,8 @@ in its own dashboard; no Firebase file is needed in this repo.
 
 ### 4. Useful Commands
 
--   List connected devices: `adb devices`
--   Type-check and lint: `npm run check`
+- List connected devices: `adb devices`
+- Type-check and lint: `npm run check`
 
 ## Development
 
@@ -57,11 +57,11 @@ Lint and format checks are automatically run on pull requests. Husky hooks ensur
 
 ### Scripts
 
--   **Start**: `npm run start` - Start the development server.
--   **Android**: `npm run android` - Run the app on an Android emulator or device.
--   **Web**: `npm run web` - Start the app in a web browser.
--   **Lint**: `npm run lint` - Run ESLint to check for code issues.
--   **Format**: `npm run format` - Run Prettier to format code.
+- **Start**: `npm run start` - Start the development server.
+- **Android**: `npm run android` - Run the app on an Android emulator or device.
+- **Web**: `npm run web` - Start the app in a web browser.
+- **Lint**: `npm run lint` - Run ESLint to check for code issues.
+- **Format**: `npm run format` - Run Prettier to format code.
 
 ## Deployment
 
@@ -69,12 +69,12 @@ The shared infrastructure (API, Cloudflare zone, secrets, client attestation, da
 [helphive-backend/docs/infrastructure.md](https://github.com/Helphive/helphive-backend/blob/main/docs/infrastructure.md).
 The app's part, checked against the live setup on 2026-11-22:
 
--   **Distribution:** Android APKs on [GitHub Releases](https://github.com/Helphive/helphive-app/releases) only. There is
-    no Play Store listing and no Play Console account. Package id `com.himaiz.helphive.app`. iOS isn't built.
--   **CI:** `.github/workflows/lint.yml` runs on every pull request: `npm install --legacy-peer-deps`, `npm run
+- **Distribution:** Android APKs on [GitHub Releases](https://github.com/Helphive/helphive-app/releases) only. There is
+  no Play Store listing and no Play Console account. Package id `com.himaiz.helphive.app`. iOS isn't built.
+- **CI:** `.github/workflows/lint.yml` runs on every pull request: `npm ci`, `npm run
 typecheck`, `npm run lint`, then Prettier, pushing any formatting fixes to the PR branch. No workflow builds the app.
--   **Releases (manual on purpose):** the maintainer builds each release locally, because EAS cloud builds queued for
-    an hour on the free tier:
+- **Releases (manual on purpose):** the maintainer builds each release locally, because EAS cloud builds queued for
+  an hour on the free tier:
 
     1. In the release commit, set `version` in `app.config.js` and `package.json` (`1.N.0` for Production N, `1.N.x` for
        fixes, `1.N.0-beta.K` for test builds) and add the version's section to `CHANGELOG.md`.
@@ -93,21 +93,26 @@ typecheck`, `npm run lint`, then Prettier, pushing any formatting fixes to the P
     `eas.json` is still in the repo, but EAS isn't used for releases. Its remote build counter is behind the real
     `versionCode`, so an EAS build would reuse an old number.
 
--   **Rollback:** Android won't install a lower `versionCode` over a higher one. To roll back, build the earlier commit
-    with a new, higher `versionCode` and publish it as the latest release. Installing an older APK means uninstalling
-    the app first, which clears its local data.
--   **Client attestation:** release builds prove they are genuine with Play Integrity. The API accepts a sideloaded APK
-    only if it is signed with the release key and runs on a device that meets device integrity. So an APK signed with any
-    other key, a debug build without a debug token, or a build on a modified device is refused on the protected routes.
--   **Secrets:** none in the app. The release keystore and its passwords stay with the maintainer, outside every repo.
-    GitHub Actions secrets aren't used.
--   **Data:** none of its own on a server. The app keeps its session in the device's secure storage and reads and writes
-    through the API.
+- **Rollback:** Android won't install a lower `versionCode` over a higher one. To roll back, build the earlier commit
+  with a new, higher `versionCode` and publish it as the latest release. Installing an older APK means uninstalling
+  the app first, which clears its local data.
+- **Client attestation:** release builds prove they are genuine with Play Integrity. The API accepts a sideloaded APK
+  only if it is signed with the release key and runs on a device that meets device integrity. So an APK signed with any
+  other key, a debug build without a debug token, or a build on a modified device is refused on the protected routes.
+- **Secrets:** none in the app. The release keystore and its passwords stay with the maintainer, outside every repo.
+  GitHub Actions secrets aren't used.
+- **Data:** none of its own on a server. The app keeps its session in the device's secure storage and reads and writes
+  through the API.
 
 ## Notes
 
--   This project uses TypeScript.
--   OneSignal is used for push notifications.
+- This project uses TypeScript. `tsc` is TypeScript 7 (`@typescript/native`); the `typescript` package is the 6.0 API
+  (`@typescript/typescript6`), which typescript-eslint and Expo still need. That alias is why `typescript` is excluded
+  from `expo install --check`.
+- `@stripe/stripe-react-native` is held at 0.82.0 (also excluded): Expo SDK 58 recommends 0.81.0, whose Android release
+  build fails ([expo/expo#52642](https://github.com/expo/expo/issues/52642)).
+- Node version: see `.nvmrc`.
+- OneSignal is used for push notifications.
 
 ## License
 

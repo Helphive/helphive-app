@@ -1,4 +1,4 @@
-import React, { memo } from "react";
+import { memo } from "react";
 import { View } from "react-native";
 import dayjs from "dayjs";
 import { StatusPill, Text, space, type Tone, makeStyles, useTheme } from "@/ui";

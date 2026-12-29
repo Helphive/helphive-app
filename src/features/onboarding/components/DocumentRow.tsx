@@ -1,4 +1,3 @@
-import React from "react";
 import { Image, View } from "react-native";
 import { Button, IconTile, Text, radius, space, makeStyles, useTheme } from "@/ui";
 import {

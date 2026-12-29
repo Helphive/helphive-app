@@ -1,7 +1,7 @@
 // Booking cards in the conversation (spec: scratch/chat-cards/spec.md, section B). An event message is not a bubble: it
 // is a card that shows the booking as it is now (from the pair's bookings, loaded once and shared through context, never
 // one request per card) plus what happened at this point in the conversation. Rules: ../bookingEvents.ts.
-import React, { createContext, memo, useContext } from "react";
+import { createContext, memo, useContext } from "react";
 import { Pressable, View } from "react-native";
 import dayjs from "dayjs";
 import { BOOKING_STATUS, BookingStatusPill, Skeleton, Text, makeStyles, radius, space, useTheme } from "@/ui";

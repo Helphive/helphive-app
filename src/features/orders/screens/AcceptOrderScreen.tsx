@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { StyleSheet, View } from "react-native";
 import { Button, ConfirmDialog, ErrorState, Notice, Screen, ScreenHeader, Skeleton, Text, space, useToast } from "@/ui";
 import { formatMoney } from "@/lib/format";
