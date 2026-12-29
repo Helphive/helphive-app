@@ -9,7 +9,7 @@ export default {
 	expo: {
 		name: "HelpHive",
 		slug: "helphive",
-		version: "1.16.0",
+		version: "1.16.1",
 		orientation: "portrait",
 		icon: "./assets/icon.png",
 		userInterfaceStyle: "automatic",
